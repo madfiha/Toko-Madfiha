@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14532d">
+  <title>TOKO MADFIHA — Pricelist Running Text</title>
+  <style>
+    :root {
+      --site-primary: #14532D;
+      --site-secondary: #BBF7D0;
+      --site-background: #000000;
+      --site-on-primary: #FFFFFF;
+      --site-on-secondary: #14532D;
+      --site-on-background: #FFFFFF;
+      --site-font-body: Arial, Helvetica, sans-serif;
+      --site-font-heading: Arial, Helvetica, sans-serif;
+      --site-heading-scale: 1;
+      --site-spacing-scale: 1;
+      --site-radius-scale: 1;
+      --site-decoration-opacity: 1;
+      color-scheme: light dark;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--site-font-body);
+      background: light-dark(#000000, #000000);
+      color: light-dark(#FFFFFF, #FFFFFF);
+    }
+    .app {
+      min-height: 100vh;
+      width: 100%;
+      border-radius: 0;
+      background-color: var(--site-background);
+      color: var(--site-on-background);
+      overflow: hidden;
+      position: relative;
+    }
+    .topbar {
+      padding: calc(22px * var(--site-spacing-scale)) 6%;
+      background: var(--site-primary);
+      color: var(--site-on-primary);
+      text-align: center;
+      box-shadow: 0 5px 18px #14532d22;
+    }
+    .brand {
+      font-family: var(--site-font-heading);
+      font-size: calc(27px * var(--site-heading-scale));
+      font-weight: 900;
+      letter-spacing: 1.5px;
+    }
+    .wrap { width: min(760px, 90%); margin: auto; }
+    .intro { text-align: center; padding: 42px 0 24px; }
+    .eyebrow {
+      display: inline-block;
+      color: #FFFFFF;
+      background: #14532D;
+      border: 1px solid #16A34A;
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 2.5px;
+    }
+    h1 {
+      margin: 16px 0 12px;
+      font-family: var(--site-font-heading);
+      font-size: clamp(29px, 7vw, 46px) * var(--site-heading-scale);
+      line-height: 1.08;
+      color: #FFFFFF;
+    }
+    .intro p {
+      color: #FFFFFF;
+      margin: 0 auto;
+      max-width: 580px;
+      line-height: 1.65;
+      font-size: 14px;
+    }
+    .prices {
+      display: block;
+      margin: 22px 0 28px;
+      padding: 18px 22px;
+      background: #102A19;
+      border: 1px solid #287044;
+      border-radius: calc(18px * var(--site-radius-scale));
+      box-shadow: 0 12px 30px #16653412;
+    }
+    .price-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 15px 4px;
+      border-bottom: 1px solid #28613A;
+      text-align: left;
+    }
+    .price-card:last-child { border-bottom: 0; }
+    .duration { color: #FFFFFF; font-size: 15px; font-weight: 700; }
+    .amount { color: #FFFFFF; font-size: 21px; font-weight: 900; white-space: nowrap; }
+    .details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .detail {
+      background: #14532D;
+      color: #FFFFFF;
+      border-radius: calc(15px * var(--site-radius-scale));
+      padding: 18px;
+      border: 1px solid #166534;
+    }
+    .detail h2 { margin: 0 0 9px; font-size: 14px; color: #BBF7D0; letter-spacing: .5px; }
+    .detail p { margin: 0; color: #FFFFFF; line-height: 1.8; font-weight: 600; }
+    .contact {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: #16A34A;
+      color: #FFFFFF;
+      font-weight: 900;
+      letter-spacing: 1px;
+      padding: 18px;
+      border-radius: calc(15px * var(--site-radius-scale));
+      margin: 20px 0 36px;
+      box-shadow: 0 8px 18px #16a34a35;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .contact:hover { background: #15803D; transform: translateY(-2px); }
+    footer { text-align: center; color: #FFFFFF; padding: 20px; font-size: 12px; }
+    @media (max-width: 480px) {
+      .prices { padding: 12px 17px; }
+      .price-card { padding: 14px 0; }
+      .amount { font-size: 20px; }
+      .details { grid-template-columns: 1fr; }
+      .intro { padding-top: 34px; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .app { --site-background: #000000; --site-on-background: #FFFFFF; }
+      .eyebrow { background: #14532D; color: #FFFFFF; border-color: #287044; }
+      h1 { color: #FFFFFF; }
+      .intro p, footer { color: #FFFFFF; }
+      .prices { background: #102A19; border-color: #28613A; }
+      .price-card { border-color: #28613A; }
+      .duration, .amount { color: #FFFFFF; }
+    }
+    @media (prefers-reduced-motion: reduce) { .contact { transition: none; } }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar"><div class="brand">TOKO MADFIHA</div></header>
+    <div class="wrap">
+      <section class="intro">
+        <div class="eyebrow">OPEN REQUEST</div>
+        <h1>VIDEO ANIMASI<br>RUNNING TEXT</h1>
+        <p>Harga murah kualitas gak murahan, request banyak video bakal dapat diskon banyak, jadi masih tergolong murah meriah!</p>
+      </section>
+      <section class="prices" aria-label="Daftar harga">
+        <article class="price-card"><div class="duration">10 detik</div><div class="amount">5K</div></article>
+        <article class="price-card"><div class="duration">15 detik</div><div class="amount">10K</div></article>
+        <article class="price-card"><div class="duration">20 detik</div><div class="amount">15K</div></article>
+        <article class="price-card"><div class="duration">25 detik</div><div class="amount">20K</div></article>
+        <article class="price-card"><div class="duration">30 detik</div><div class="amount">25K</div></article>
+      </section>
+      <section class="details">
+        <div class="detail"><h2>FORMAT VIDEO</h2><p>MP4<br>GIF</p></div>
+        <div class="detail"><h2>PAYMENT</h2><p>QRIS<br>DANA</p></div>
+      </section>
+      <a class="contact" href="https://wa.me/628812969164?text=Permisi%2C%20Saya%20Mau%20Request%20Animasi%20Videotron." target="_blank" rel="noopener">WHATSAPP</a>
+    </div>
+    <footer>© 2026 TOKO MADFIHA · Jasa Pembuatan Animasi Videotron Bus</footer>
+  </main>
+</body>
+</html>
